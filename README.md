@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a970ff,100:ff69b4&height=210&section=header&text=RYO%20YAMADA%20MD&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=WhatsApp%20Multi-Device%20Bot&descSize=18&descAlignY=58" width="100%" alt="RYO YAMADA MD"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a970ff,100:ff69b4&height=210&section=header&text=RPANZ%20MD&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=WhatsApp%20Multi-Device%20Bot&descSize=18&descAlignY=58" width="100%" alt="RYO YAMADA MD"/>
 
 <img src="https://raw.githubusercontent.com/himanackerman/Image/main/1768265694471-117.jpeg" width="320" style="border-radius:16px" alt="RPANZ STORE"/>
 
