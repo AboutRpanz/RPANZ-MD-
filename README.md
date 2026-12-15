@@ -2,26 +2,26 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a970ff,100:ff69b4&height=210&section=header&text=RYO%20YAMADA%20MD&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=WhatsApp%20Multi-Device%20Bot&descSize=18&descAlignY=58" width="100%" alt="RYO YAMADA MD"/>
 
-<img src="https://raw.githubusercontent.com/himanackerman/Image/main/1768265694471-117.jpeg" width="320" style="border-radius:16px" alt="RYO YAMADA"/>
+<img src="https://raw.githubusercontent.com/himanackerman/Image/main/1768265694471-117.jpeg" width="320" style="border-radius:16px" alt="RPANZ STORE"/>
 
-<a href="https://github.com/himanackerman/RYO-YAMADA-MD-"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C77DFF&center=true&vCenter=true&width=560&lines=Modular+%E2%8B%85+Ringan+%E2%8B%85+Plugin+Based;Login+lewat+Pairing+Code+atau+QR;Prefix+fleksibel+atau+tanpa+prefix;Plugin+dimuat+otomatis+tanpa+restart" alt="Typing SVG"/></a>
+<a href="https://github.com/himanackerman/RPANZ-MD-"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C77DFF&center=true&vCenter=true&width=560&lines=Modular+%E2%8B%85+Ringan+%E2%8B%85+Plugin+Based;Login+lewat+Pairing+Code+atau+QR;Prefix+fleksibel+atau+tanpa+prefix;Plugin+dimuat+otomatis+tanpa+restart" alt="Typing SVG"/></a>
 
 <br>
 
 ![Node](https://img.shields.io/badge/Node.js-v20+-a970ff?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1a2e)
 ![Baileys](https://img.shields.io/badge/Baileys-Multi--Device-ff69b4?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1a1a2e)
-![Stars](https://img.shields.io/github/stars/himanackerman/RYO-YAMADA-MD-?style=for-the-badge&color=ffd54f&label=%E2%98%86%20Stars&labelColor=1a1a2e)
-![Forks](https://img.shields.io/github/forks/himanackerman/RYO-YAMADA-MD-?style=for-the-badge&color=6fd6ff&label=%E2%9C%A6%20Forks&labelColor=1a1a2e)
+![Stars](https://img.shields.io/github/stars/AboutRpanz/RPANZ-MD-?style=for-the-badge&color=ffd54f&label=%E2%98%86%20Stars&labelColor=1a1a2e)
+![Forks](https://img.shields.io/github/forks/AboutRpanz/RPANZ-MD-?style=for-the-badge&color=6fd6ff&label=%E2%9C%A6%20Forks&labelColor=1a1a2e)
 
-[![WhatsApp Channel](https://img.shields.io/badge/📢_Join_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbAYjQgKrWQulDTYcg2K)
+[![WhatsApp Channel](https://img.shields.io/badge/📢_Join_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb8pvNiDuMRiFXLhM91E)
 
 <br>
 
-[![Clone Repo](https://img.shields.io/badge/⬇_Clone_Repo-a970ff?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/himanackerman/RYO-YAMADA-MD-.git)
-[![Download ZIP](https://img.shields.io/badge/📦_Download_ZIP-7bed9f?style=for-the-badge&logo=github&logoColor=black&labelColor=1a1a2e)](https://github.com/himanackerman/RYO-YAMADA-MD-/archive/refs/heads/master.zip)
-[![View Source](https://img.shields.io/badge/📂_View_Source-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/himanackerman/RYO-YAMADA-MD-)
-[![Report Issue](https://img.shields.io/badge/🐛_Report_Issue-ffd54f?style=for-the-badge&logo=github&logoColor=black&labelColor=1a1a2e)](https://github.com/himanackerman/RYO-YAMADA-MD-/issues)
-[![License](https://img.shields.io/github/license/himanackerman/RYO-YAMADA-MD-?style=for-the-badge&color=6fd6ff&label=📜%20License&labelColor=1a1a2e)](https://github.com/himanackerman/RYO-YAMADA-MD-/blob/master/LICENSE)
+[![Clone Repo](https://img.shields.io/badge/⬇_Clone_Repo-a970ff?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/AboutRpanz/RPANZ-MD-.git)
+[![Download ZIP](https://img.shields.io/badge/📦_Download_ZIP-7bed9f?style=for-the-badge&logo=github&logoColor=black&labelColor=1a1a2e)](https://github.com/AboutRpanz/RPANZ-MD-/archive/refs/heads/master.zip)
+[![View Source](https://img.shields.io/badge/📂_View_Source-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/AboutRpanz/RPANZ-MD-)
+[![Report Issue](https://img.shields.io/badge/🐛_Report_Issue-ffd54f?style=for-the-badge&logo=github&logoColor=black&labelColor=1a1a2e)](https://github.com/AboutRpanz/RPANZ-MD-/issues)
+[![License](https://img.shields.io/github/license/AboutRpanz/RPANZ-MD-?style=for-the-badge&color=6fd6ff&label=📜%20License&labelColor=1a1a2e)](https://github.com/AboutRpanz/RPANZ-MD-/blob/master/LICENSE)
 
 <br>
 
@@ -39,7 +39,7 @@
 
 ## ⊹ ࣪ ˖ Tentang
 
-**RYO YAMADA MD** adalah bot WhatsApp Multi-Device berbasis Node.js & Baileys dengan sistem **plugin modular**. Dibuat untuk hiburan, downloader, AI, sticker, game, dan otomatisasi WhatsApp — semuanya rapi dalam satu ekosistem plugin yang gampang dikembangkan.
+**RPANZ MD** adalah bot WhatsApp Multi-Device berbasis Node.js & Baileys dengan sistem **plugin modular**. Dibuat untuk hiburan, downloader, AI, sticker, game, dan otomatisasi WhatsApp — semuanya rapi dalam satu ekosistem plugin yang gampang dikembangkan.
 
 <br>
 
@@ -99,15 +99,15 @@
 **Pakai Git**
 
 ```bash
-git clone https://github.com/himanackerman/RYO-YAMADA-MD-.git
-cd RYO-YAMADA-MD-
+git clone https://github.com/AboutRpanz/RPANZ-MD-.git
+cd RPANZ-MD-
 npm install
 ```
 
 **Atau tanpa Git** — klik tombol **Download ZIP** di atas, extract, lalu:
 
 ```bash
-cd RYO-YAMADA-MD--master
+cd RPANZ-MD--master
 npm install
 ```
 
@@ -121,11 +121,11 @@ Edit `config.js`:
 
 ```js
 global.owner = [...]
-global.namebot = 'RYO YAMADA MD'
+global.namebot = 'RPANZ MD'
 
 global.usePairingCode = true        // true = pairing code, false = QR
 global.pairingNumber = '628xxxxxxxxxx'   // nomor WhatsApp bot (format 62, tanpa + / spasi)
-global.pairingCode = 'ABCD1234'     // opsional: kode custom, tepat 8 karakter huruf/angka
+global.pairingCode = 'RPANZSTR'     // opsional: kode custom, tepat 8 karakter huruf/angka
 
 global.prefix = '.'                 // lihat opsi prefix di bawah
 ```
@@ -202,7 +202,7 @@ Setelah upload, jalankan `npm install` (atau hapus `node_modules` lalu install u
 ## ✦ Struktur Folder
 
 ```
-RYO-YAMADA-MD-/
+RPANZ-MD-/
 ├── index.js        → launcher + auto restart
 ├── main.js         → koneksi WhatsApp, login, loader plugin
 ├── handler.js      → pemroses pesan & command
@@ -389,7 +389,7 @@ Project ini dibuat untuk pembelajaran dan penggunaan pribadi. Jangan gunakan unt
 
 ⭐ **Suka project ini? Kasih bintang ya~** ⭐
 
-**RYO YAMADA MD**
+**RPANZ MD**
 *Simple ⋅ Fast ⋅ Modular*
 
 made with Node.js
