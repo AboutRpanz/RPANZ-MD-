@@ -447,5 +447,8 @@ let handler = async (m, { conn, usedPrefix, command, text, isAdmin, isOwner }) =
 handler.command = /^(smenu|p|pay|snk|c|r|addr|rank|v|d|x|addp|seth|delp)$/i
 handler.tags = ['store']
 handler.help = ['smenu', 'p', 'pay', 'snk', 'c', 'r', 'addr', 'rank', 'v', 'd', 'x', 'addp', 'seth', 'delp']
+handler.limit = false
+handler.register = false
+handler.group = false
 
 export default handler
