@@ -46,7 +46,7 @@
     "archiver": "^7.0.1",
     "awesome-phonenumber": "^5.10.0",
     "axios": "^1.4.0",
-    "baileys": "latest",
+    "baileys": "github:SakataOffcReal/baileys",
     "bing-translate-api": "^4.0.2",
     "brat-canvas": "^1.0.30",
     "bytenode": "^2.1.0",
